@@ -5,7 +5,7 @@ La Transformación Digital es clave en Ciencia de Datos porque cambia cómo se r
 
 ## Contenido del repositorio
 - `README.md`: Breve explicación sobre la importancia de la Transformación Digital en Ciencia de Datos.
-- `promedio.py`: Script en Python con una función documentada mediante *docstring* para calcular el promedio de una lista de números.
+- `cultura_6_2.ipynb`: Script en Python con una función documentada mediante *docstring* para calcular el promedio de una lista de números.
 
 ## Uso del script de Python
 Ejecuta el archivo desde la terminal o tu editor de código:
